@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d6954a310b68bc04592faa6ce7cb5bc3, type: 3}
+  m_Name: GameBalance
+  m_EditorClassIdentifier: Assembly-CSharp::GameBalance
+  dayDuration: 90
+  nightDuration: 60
+  surviveDays: 5
+  enableDebugKeys: 1
+  playerMoveSpeed: 8
+  mapHalfSize: 38
+  cameraHeight: 28
+  cameraBackDistance: 28
+  cameraFov: 40
+  cameraFollowSmooth: 6
+  regionDailyDemand:
+  - 30
+  - 40
+  - 25
+  yellowThreshold: 34
+  greenThreshold: 100
+  progressRed: {r: 0.9, g: 0.15, b: 0.15, a: 1}
+  progressYellow: {r: 0.95, g: 0.85, b: 0.15, a: 1}
+  progressGreen: {r: 0.35, g: 0.8, b: 0.2, a: 1}
+  fallenColor: {r: 0.25, g: 0.05, b: 0.35, a: 1}
+  highlightRadius: 8
+  highlightColor: {r: 0.6, g: 1, b: 0.5, a: 0.35}
+  fallenGraceSeconds: 3
+  connectedDrainPerNight: 12
+  disconnectedDecayPerNight: 8
+  dangerThreshold: 34
+  savedResidentialIncome: 10
+  savedDefenseFireBonus: 0.2
+  pipeMaterialPerUnit: 1
+  pipeSegmentStep: 1.5
+  pipeWidth: 0.4
+  pipeHeight: 0.3
+  pipeRefundRatio: 0.5
+  pipeMaxGapMultiplier: 4
+  startMaterials: 150
+  startMoney: 0
+  startCleanWater: 0
+  dailyGeneralWater: 60
+  airdropWaterPerDay: 5
+  airdropMaterials: 25
+  airdropMaterialsGrowth: 5
+  purifyMaterialCost: 0.5
+  purifyYield: 0.8
+  waterSellPrice: 2
+  zombieBaseCount: 6
+  zombieGrowthPerDay: 5
+  zombieSpeed: 3
+  zombieSpeedGrowthPerDay: 0.2
+  zombieHealth: 1
+  zombieErosionPerSecond: 2
+  zombieStopDistance: 3.8
+  spawnWindowFraction: 0.7
+  waterPerShot: 1
+  turretFireInterval: 0.8
+  turretRange: 60
+  bulletSpeed: 30
+  bulletDamage: 1
+  bulletHitRadius: 1
+  pipeUpgrade:
+    displayName: "\u7BA1\u7EBF\u6548\u7387"
+    costs: 280000005000000078000000
+    effectPerLevel: 0.15
+  purifyUpgrade:
+    displayName: "\u51C0\u6C34\u6548\u7387"
+    costs: 320000006400000096000000
+    effectPerLevel: 0.08
+  defenseUpgrade:
+    displayName: "\u9632\u7EBF\u5F3A\u5EA6"
+    costs: 3c00000078000000b4000000
+    effectPerLevel: 0.15
+  defenseRangePerLevel: 5
+  tutorialSeconds: 30
+  screenShakeAmplitude: 0.25
+  screenShakeDuration: 0.15
